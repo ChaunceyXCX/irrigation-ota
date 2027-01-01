@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "file": "firmware-v1.4.2.bin",
-  "prev_version": "1.4.1",
-  "prev_file": "firmware-v1.4.1.bin",
-  "sha256": "cf5cf2d31094ba54b1054cd0ff0a8d1c60124a377b9bb53edbd14a86edbf2bd9",
-  "sig": "eaff510285a7f9e6e9fdbfa2197fc5413d0bad53743ffa634b1dfdc7a1514bcabe958e7ffbccaf001fdb7ea816a609ebd8c42f3ebeb0f0a236efce7189016b45",
-  "prev_sha256": "9608adc5e97974610643d987eaaf880f8aa2684c8b7d716667719e47ed1ae360",
-  "prev_sig": "3da5a0b8265493c7cb4ac0534a66f904725d95f9f4dca775f5c4784833acd9c30f0337fa04627a1c36694fe1307618419cf9dc4a95c46ba86a9b80648b96d820",
-  "notes": "release v1.4.2"
+  "version": "1.4.3",
+  "file": "firmware-v1.4.3.bin",
+  "prev_version": "1.4.2",
+  "prev_file": "firmware-v1.4.2.bin",
+  "sha256": "a11b16135a7414d5149fe5c31d1ded45164b17c230943f3d0c6d7fa6c5bc8300",
+  "sig": "4d1bec13f3a6d7fa9f29d3a00a5a050bec8b46a97fbe3afb36a866974efd92875c3dee81083171af13a6398a0aa52805a6429644ca25f64e5d9d2459c0e56445",
+  "prev_sha256": "cf5cf2d31094ba54b1054cd0ff0a8d1c60124a377b9bb53edbd14a86edbf2bd9",
+  "prev_sig": "6c662adb29d0ef79233bf13193902c06d727430c3e9bb374734488941c6afa6752fa829a89685b17a932c71a596b2ec02fa7c24e0f66666eb8e06f6c31247750",
+  "notes": "release v1.4.3"
 }
